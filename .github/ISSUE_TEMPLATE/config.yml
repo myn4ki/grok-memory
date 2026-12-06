@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/myn4ki/grok-memory/security/advisories/new
+    about: Please report security issues privately.
+  - name: 📚 xAI API documentation
+    url: https://docs.x.ai
+    about: Questions about the Grok API itself.

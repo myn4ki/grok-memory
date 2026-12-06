@@ -1,0 +1,42 @@
+name: 🐛 Bug report
+description: Something is not working as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Never paste your API key.** For security issues use private reporting instead (see SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug, including the full error output.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The exact command or configuration you used.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: grok-memory version
+      placeholder: "1.0.0"
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node.js version and Grok model
+      placeholder: "Ubuntu 24.04, Node 22.11, grok-4.7"

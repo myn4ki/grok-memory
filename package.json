@@ -1,0 +1,42 @@
+{
+  "name": "grok-memory",
+  "version": "1.0.0",
+  "description": "Long-term memory for Grok (xAI): ingest a whole book or codebase once, then ask anything with cited answers. Local-first, zero dependencies, CLI + MCP server.",
+  "type": "module",
+  "bin": {
+    "grok-memory": "bin/grok-memory.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "long-term-memory",
+    "long-context",
+    "rag",
+    "mcp",
+    "books",
+    "codebase",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myn4ki/grok-memory.git"
+  },
+  "homepage": "https://github.com/myn4ki/grok-memory#readme",
+  "bugs": {
+    "url": "https://github.com/myn4ki/grok-memory/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
